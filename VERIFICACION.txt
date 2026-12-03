@@ -1,0 +1,6 @@
+Compilación de producción: OK.
+9 pruebas unitarias: OK.
+42 comprobaciones SQL locales de instalación y seguridad: OK.
+Navegador de escritorio y móvil, y fuente propia en demostración local: OK.
+Migración, Storage, publicación e historial en Supabase del propietario: pendientes.
+Despliegue en Vercel del propietario: pendiente.
