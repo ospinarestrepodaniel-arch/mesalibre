@@ -1,0 +1,1167 @@
+{
+  "restaurant": {
+    "name": "Forest Coffee Shop",
+    "slug": "forest-coffee",
+    "description": "Carta de demostración: no recibe ni confirma pedidos.",
+    "currency": "COP",
+    "whatsapp": null,
+    "primary_color": "#234F3D",
+    "background_color": "#F7F3EA",
+    "accent_color": "#C66B4E",
+    "logo_url": "/demo-assets/1ed6a196a5c09c6435.webp"
+  },
+  "menu": {
+    "name": "Menú",
+    "slug": "principal"
+  },
+  "location": {
+    "name": "Medellín",
+    "address": "Transversal 39 # 74-20 edificio plaza del parque"
+  },
+  "categories": [
+    {
+      "id": "KStQqNK2D5pUXKMkkOgL",
+      "name": "BEBIDAS FOREST (BEBIDAS DE AUTOR)",
+      "description": "",
+      "banner_url": "/demo-assets/1bf467c85f1f0e0e7b.webp",
+      "products": [
+        {
+          "id": "TFimQOFLPrMrpwagBuxw",
+          "name": "Guandolbrew",
+          "description": "Cold Brew, guandolo, limón mandarino, hierba buena y soda",
+          "price": 22500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/272c39cbdd47dff0a5.webp",
+              "alt_text": "Guandolbrew"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "1MeO1BMtsUMByGl9x512",
+          "name": "Cold Brew Almíbar de Sandía",
+          "description": "Con albahaca y soda.",
+          "price": 23500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/dd084a6dff71411e98.webp",
+              "alt_text": "Cold Brew Almíbar de Sandía"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "dQGDkQJpf1O3I4ubWbSx",
+          "name": "Cold  Brew Frutos Rojos",
+          "description": "Cold Brew, Mermelada de Frutos Rojos, Albahaca, Ginger Beer",
+          "price": 22500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/f422abae0fcdd29fdc.webp",
+              "alt_text": "Cold  Brew Frutos Rojos"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "5ihdW2Moq7PoWQCoUQ3U",
+          "name": "Cold Brew Almíbar de Eucalipto",
+          "description": "Con juniper de toronja.",
+          "price": 22500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/2e502e9d5727c4b09d.webp",
+              "alt_text": "Cold Brew Almíbar de Eucalipto"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "5pU61C4ik3cDYTtqCsQV",
+          "name": "Cold Brew Tonic Jengibre y Naranja.",
+          "description": "Cold Brew, Zumo de Naranja, Almíbar de Jengibre, Tónica",
+          "price": 22500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/f44a6244e1b4f7295e.webp",
+              "alt_text": "Cold Brew Tonic Jengibre y Naranja."
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "Zr6GUBVpGSzXlP5J3tYT",
+          "name": "Cold Brew Lulo, Romero y Canela",
+          "description": "",
+          "price": 22900,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/56c8a469b94605fb35.webp",
+              "alt_text": "Cold Brew Lulo, Romero y Canela"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "EOARsd4OjtUDxbQsGjUn",
+          "name": "Cold Brew Tamarindo y Soda",
+          "description": "",
+          "price": 21500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/c31634585d25b27609.webp",
+              "alt_text": "Cold Brew Tamarindo y Soda"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "hzIELI9y6C92n0arSecd",
+          "name": "Cáscara de Café con Soda y Romero",
+          "description": "",
+          "price": 23500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/8cd025e5112aaba5df.webp",
+              "alt_text": "Cáscara de Café con Soda y Romero"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "JUpyYLAEghmJ3JKRhhNd",
+          "name": "Cold Brew Gulupa, Hierbabuena y Soda",
+          "description": "",
+          "price": 23500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/baf42cc5e5ed28a9bc.webp",
+              "alt_text": "Cold Brew Gulupa, Hierbabuena y Soda"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "11qSfpYtz7UyFHNdI9b0",
+          "name": "Cold Brew Naranja",
+          "description": "Con almíbar de cardamomo.",
+          "price": 21500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/57e38c552396c207ab.webp",
+              "alt_text": "Cold Brew Naranja"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "yFOcmhu58wXahHYfeuA7",
+          "name": "Ginger Coffee",
+          "description": "Espresso, almíbar de jengibre, limón, hierbabuena y soda.",
+          "price": 21900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/653191e1ff5f5983dd.webp",
+              "alt_text": "Ginger Coffee"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "Uh9Esu3deuugirojIuM4",
+          "name": "Rose Cold Brew",
+          "description": "Cold Brew, juniper de rosas y cidra.",
+          "price": 21900,
+          "availability": "sold_out",
+          "is_new": true,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/2a574150712cf33162.webp",
+              "alt_text": "Rose Cold Brew"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "9kGZtyHLurakwv5BQH7l",
+          "name": "Limonada de Cáscara de Café",
+          "description": "Infusión de Cascara de Café con Limón y Azúcar",
+          "price": 18900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/04f57fc526d8d03ff0.webp",
+              "alt_text": "Limonada de Cáscara de Café"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "8pplpleLmi3wlIKGDdxd",
+      "name": "BREW LAB",
+      "description": "",
+      "banner_url": "/demo-assets/78d046abcc84133f00.webp",
+      "products": [
+        {
+          "id": "JEo5nKDcKDzNRma9ieOb",
+          "name": "Aeropress",
+          "description": "Versátil e intenso.",
+          "price": 13000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [
+            {
+              "id": "JEo5nKDcKDzNRma9ieOb-0",
+              "name": "1 Taza",
+              "price": 13000,
+              "is_available": true
+            },
+            {
+              "id": "JEo5nKDcKDzNRma9ieOb-1",
+              "name": "2 Tazas",
+              "price": 19000,
+              "is_available": true
+            }
+          ],
+          "images": [
+            {
+              "url": "/demo-assets/99775d26ca15ab851d.webp",
+              "alt_text": "Aeropress"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "0zdRO3M8wz4dyeuhViJD",
+          "name": "Origami",
+          "description": "Frutal y pronunciado.",
+          "price": 13000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": true,
+          "variants": [
+            {
+              "id": "0zdRO3M8wz4dyeuhViJD-0",
+              "name": "1 Taza",
+              "price": 13000,
+              "is_available": true
+            },
+            {
+              "id": "0zdRO3M8wz4dyeuhViJD-1",
+              "name": "2 Tazas",
+              "price": 19000,
+              "is_available": true
+            }
+          ],
+          "images": [
+            {
+              "url": "/demo-assets/a0c85025e0c67541dc.webp",
+              "alt_text": "Origami"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "hSV5Ri18AuwQDvsSnQOn",
+          "name": "V60",
+          "description": "Jugoso y con carácter.",
+          "price": 13000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [
+            {
+              "id": "hSV5Ri18AuwQDvsSnQOn-0",
+              "name": "1 Taza",
+              "price": 13000,
+              "is_available": true
+            },
+            {
+              "id": "hSV5Ri18AuwQDvsSnQOn-1",
+              "name": "2 Tazas",
+              "price": 19000,
+              "is_available": true
+            }
+          ],
+          "images": [
+            {
+              "url": "/demo-assets/dec50ffa794d3c865a.webp",
+              "alt_text": "V60"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "DjE7PX0Ms1J3rIyqCmaa",
+      "name": "BREBAJES CLÁSICOS (CÓCTELES)",
+      "description": "",
+      "banner_url": "/demo-assets/4d4dbc009cc4f4f314.webp",
+      "products": [
+        {
+          "id": "0DjE7PX0Ms1J3rIyqCmaa",
+          "name": "Pisco Sour",
+          "description": "",
+          "price": 45000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "QaTyzuImNyR9gY9q86Sq",
+      "name": "BREBAJES DEL BOSQUE (CÓCTELES DE AUTOR)",
+      "description": "",
+      "banner_url": "/demo-assets/10af6064494cf61ea4.webp",
+      "products": [
+        {
+          "id": "Kg4ITFPlSDV2eIvr7AyB",
+          "name": "Femento",
+          "description": "Ron blanco Havana, Campari, Shrub de pera y albahaca.",
+          "price": 42500,
+          "availability": "sold_out",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "nOB3eajjd2BXyiqGkEvu",
+          "name": "Gulupatzo",
+          "description": "Mezcal Monte Lobos, Vermouth, Almibar de Gulupa, Limón, Ginger Beer.",
+          "price": 52200,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "KSYufycPXwqFFH2EmJuV",
+          "name": "Vermouth",
+          "description": "Vermouth, Cold brew, limon, soda",
+          "price": 25000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "q972XVzARqiLtYYWAx1I",
+      "name": "OTRAS BEBIDAS",
+      "description": "",
+      "banner_url": "/demo-assets/507f231b821549235d.webp",
+      "products": [
+        {
+          "id": "McJlDVN3dIqZq1qR6z86",
+          "name": "Blueberry Chai Lemonade (frío)",
+          "description": "Chai tradicional, arándanos, espirulina, limón, soda",
+          "price": 17500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": true,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "sJ9RkZdU7Ka6pCe70VCW",
+          "name": "Limonada de Matcha",
+          "description": "",
+          "price": 17000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "hUc0DMSKHfnMArO9Xf6R",
+          "name": "Matcha Latte (Caliente)",
+          "description": "",
+          "price": 15500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "qqPuz99wtjJKpsuSE6Cu",
+          "name": "Matcha Latte (Frio)",
+          "description": "",
+          "price": 16000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "2K6SKjqRRdnUaFToIeB0",
+      "name": "CAFÉ EN GRANO",
+      "description": "",
+      "banner_url": null,
+      "products": [
+        {
+          "id": "t4dYgq49WEMQq2QUJpnN",
+          "name": "Media Libra Traditional Coffee",
+          "description": "De Jericó - Antioquia.",
+          "price": 34000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ada1ead02d34f9d560.webp",
+              "alt_text": "Media Libra Traditional Coffee"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "RglcHGnjmXs99hToOjnM",
+          "name": "Media Libra Espresso Coffee",
+          "description": "De Acevedo - Huila.",
+          "price": 36000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/6b56768be8a647675a.webp",
+              "alt_text": "Media Libra Espresso Coffee"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "0GGxikM37iCb3cEPqjHI",
+      "name": "CROISSANTS",
+      "description": "",
+      "banner_url": "/demo-assets/51e62b6d37bf1d043a.webp",
+      "products": [
+        {
+          "id": "4hXKr61n3jAv37TnuGG2",
+          "name": "Croissant de tocineta y queso",
+          "description": "",
+          "price": 11500,
+          "availability": "available",
+          "is_new": true,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/d816d44bb0ae2db469.webp",
+              "alt_text": "Croissant de tocineta y queso"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "2BGDa1xL1oV7rcuvPx72",
+          "name": "Croissant de Tres Quesos",
+          "description": "",
+          "price": 11500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/46dc43638365e750ab.webp",
+              "alt_text": "Croissant de Tres Quesos"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "97idGi8t7bt2egD4dNu8",
+          "name": "Croissant de Pistacho",
+          "description": "",
+          "price": 11500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ec5547b9da0b5d5ce0.webp",
+              "alt_text": "Croissant de Pistacho"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "VL4DY5Fa5ukjnwbNkb9P",
+          "name": "Croissant Espinaca y Queso",
+          "description": "",
+          "price": 11500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/f6a5d9ccd1a83ef0e0.webp",
+              "alt_text": "Croissant Espinaca y Queso"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "e3ZyKOlgjtd6exvpy6A9",
+      "name": "CAFÉS CALIENTES",
+      "description": "",
+      "banner_url": null,
+      "products": [
+        {
+          "id": "WgVhPM0srLap5EHMK6ad",
+          "name": "Espresso",
+          "description": "",
+          "price": 9000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/a9e4ac02dd2ccba70b.webp",
+              "alt_text": "Espresso"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "poRVjlStzDvjSgJcRRkm",
+          "name": "Espresso Doble",
+          "description": "",
+          "price": 9800,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/a5862ec2f48f97796f.webp",
+              "alt_text": "Espresso Doble"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "L0Fy2yS3b001ozDgQ9fx",
+          "name": "Americano",
+          "description": "",
+          "price": 8900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/66968804796922337c.webp",
+              "alt_text": "Americano"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "OXbQX3g02otgTdKyebgR",
+          "name": "Macchiato",
+          "description": "",
+          "price": 9900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/178ffbacc679b165ae.webp",
+              "alt_text": "Macchiato"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "RKmqX05S0sH0187DCzyc",
+          "name": "Flat White",
+          "description": "",
+          "price": 9900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/f3a4cf96d494b1b61c.webp",
+              "alt_text": "Flat White"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "CbrF5ErWsd9zBtZk1uid",
+          "name": "Latte",
+          "description": "",
+          "price": 10500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ac3b4d2bc6b88961d4.webp",
+              "alt_text": "Latte"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "DaGwaXDcXnYYjr9xKrjS",
+          "name": "Capuccino",
+          "description": "",
+          "price": 11200,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/b9c78d444e236c8c4c.webp",
+              "alt_text": "Capuccino"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "p0vmsTLxkAweXnY1UNHx",
+          "name": "Caramel Latte",
+          "description": "",
+          "price": 13700,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/637913c0c1459685d4.webp",
+              "alt_text": "Caramel Latte"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "q0axHosN2lENaHO1N23q",
+          "name": "Mocaccino",
+          "description": "",
+          "price": 13800,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/8a03df17f93abd05f4.webp",
+              "alt_text": "Mocaccino"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "TMcNNWaoi9AgczoOnUnv",
+      "name": "CAFÉS FRÍOS",
+      "description": "",
+      "banner_url": null,
+      "products": [
+        {
+          "id": "kUBhZWu1IkP35urpaYtw",
+          "name": "Cold Brew",
+          "description": "18 horas de extracción en frío  que resaltan la esencia de nuestra casa. Esta mezcla combina un 60% de café variedad Caturra/Castillo con un 40% de los cafés exóticos disponibles en tienda, logrando así una bebida equilibrada y refrescante. Suaves notas florales y aromáticas se entrelazan con un cuerpo sedoso, creando una experiencia única que refleja la diversidad de Forest.",
+          "price": 16500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": true,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/830a948a11dac628dc.webp",
+              "alt_text": "Cold Brew"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "eG04sMw2qU2E5chVI7s4",
+          "name": "Limonada de Café",
+          "description": "",
+          "price": 17500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/09d79cb55d359679e2.webp",
+              "alt_text": "Limonada de Café"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "Ma9ex3akiSdbcqycUkBK",
+          "name": "Caramel Latte",
+          "description": "",
+          "price": 14800,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/b04781817b076122ce.webp",
+              "alt_text": "Caramel Latte"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "5aQBU5eGXAb19zFAdsba",
+          "name": "Mocca",
+          "description": "",
+          "price": 14800,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/baf684d44385baf520.webp",
+              "alt_text": "Mocca"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "VWw5z14x9nXRf6NM8Km0",
+          "name": "Capuccino",
+          "description": "",
+          "price": 12000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/5318f3b1bf8863448b.webp",
+              "alt_text": "Capuccino"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "qKyPdlQAJMGJDhyz9E8V",
+          "name": "Latte",
+          "description": "",
+          "price": 11500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "iMyxCTXAR6IZYn6knKUZ",
+          "name": "Frappe Cafe y Caramelo",
+          "description": "",
+          "price": 18500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ae5bb3159106050430.webp",
+              "alt_text": "Frappe Cafe y Caramelo"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "4IUGy68PveNW391R6DlW",
+          "name": "Frappe de Café",
+          "description": "",
+          "price": 17000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "RnjZagGShvWPKa2eqfau",
+      "name": "SÁNDWICHES",
+      "description": "",
+      "banner_url": "/demo-assets/0f803e3560fcae0bbd.webp",
+      "products": [
+        {
+          "id": "r0aeyLOob9TOaSe1I8FY",
+          "name": "Sándwich Jamón de Pavo",
+          "description": "Pan de masa madre, jamón de pavo, queso cheddar, aguacate, queso crema philadelphia y salsa de uchuva con chile ancho.",
+          "price": 34500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/d6b73604b8dc417e5f.webp",
+              "alt_text": "Sándwich Jamón de Pavo"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "iuICu3eXaVmMwS9lTLcU",
+          "name": "Sándwich Panceta Ahumada",
+          "description": "Pan de masa madre, panceta ahumada, queso para asar, mezclum, aguacate, tomate y reducción de balsámico.",
+          "price": 34500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/c8defad873a435f871.webp",
+              "alt_text": "Sándwich Panceta Ahumada"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "pHqGptLSgluu6MbBBVmt",
+      "name": "TOSTADAS DE AGUACATE",
+      "description": "",
+      "banner_url": "/demo-assets/f4291b51d6ec8d4e97.webp",
+      "products": [
+        {
+          "id": "PJMcuOVVwCSPiLoi57cW",
+          "name": "Tostada Jamón Serrano",
+          "description": "Pan de masa madre, aguacate, queso crema philadelphia, albahaca, tomates secos, jamón serrano y reducción balsámica.",
+          "price": 26500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ba8ecdfbd0fcc6151a.webp",
+              "alt_text": "Tostada Jamón Serrano"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "fssHjTziFz6AIqIiAmLX",
+          "name": "Tostadas Queso Asado X2",
+          "description": "Pan de masa madre, aguacate, queso asado, salsa de frutos amarillos y peperoncino.",
+          "price": 26500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/ea02230a7f72dd38f2.webp",
+              "alt_text": "Tostadas Queso Asado X2"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "xx88suSN8nXI8013CX7S",
+      "name": "PANADERÍA",
+      "description": "",
+      "banner_url": "/demo-assets/98d24bb23aef855e71.webp",
+      "products": [
+        {
+          "id": "5I1kyE41kVIRcPscL7Lw",
+          "name": "Palito de Queso",
+          "description": "",
+          "price": 12500,
+          "availability": "sold_out",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/da6359697c5397a4b0.webp",
+              "alt_text": "Palito de Queso"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "1HYAQrhByQEd6qmGr6IE",
+      "name": "REPOSTERÍA",
+      "description": "",
+      "banner_url": "/demo-assets/31b64bee18c927c501.webp",
+      "products": [
+        {
+          "id": "1Eg33efMZXVykSZBqpa9",
+          "name": "Bruce Cake (Chocolate)",
+          "description": "",
+          "price": 14900,
+          "availability": "sold_out",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/a4ab5c9fac55c81ed2.webp",
+              "alt_text": "Bruce Cake (Chocolate)"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "sTig4XeoT9WidCCYHnzr",
+          "name": "Torta de Almojábana",
+          "description": "",
+          "price": 14900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/818c2e1f9ef218ca31.webp",
+              "alt_text": "Torta de Almojábana"
+            }
+          ],
+          "allergens": []
+        },
+        {
+          "id": "tgcFqIpAaW43POvipmuJ",
+          "name": "Torta de Zanahoria",
+          "description": "",
+          "price": 14900,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [
+            {
+              "url": "/demo-assets/8a3275f847c6c94161.webp",
+              "alt_text": "Torta de Zanahoria"
+            }
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "8FJSAOHL56A15BhT2zqm",
+      "name": "ADICIONES",
+      "description": "",
+      "banner_url": "/demo-assets/3465289723ed96cfc3.webp",
+      "products": [
+        {
+          "id": "7YNUxbRozd4anVJKGXWk",
+          "name": "Adición Premium Coffee",
+          "description": "Pregunta su disponibilidad.",
+          "price": 8000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "Mx0wJYtnluV7q0QSFhT4",
+          "name": "Adición Jamón de Pavo",
+          "description": "",
+          "price": 10000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "28FJSAOHL56A15BhT2zqm",
+          "name": "Chantilly",
+          "description": "",
+          "price": 5000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "38FJSAOHL56A15BhT2zqm",
+          "name": "Chocolate Hershey's",
+          "description": "",
+          "price": 3500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "V8m9njTYVvG3D4Gu58jg",
+          "name": "Leche",
+          "description": "",
+          "price": 5000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "ye28Yj6QA8NCwUZcaC44",
+          "name": "Leche de Almendras",
+          "description": "",
+          "price": 6500,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "68FJSAOHL56A15BhT2zqm",
+          "name": "Platanitos",
+          "description": "",
+          "price": 6000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "pK9TQaoKtP84JloLlX46",
+          "name": "Queso Asado",
+          "description": "",
+          "price": 8000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": false,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        },
+        {
+          "id": "88FJSAOHL56A15BhT2zqm",
+          "name": "Adición Exotic Coffee",
+          "description": "",
+          "price": 10000,
+          "availability": "available",
+          "is_new": false,
+          "is_recommended": true,
+          "variants": [],
+          "images": [],
+          "allergens": []
+        }
+      ]
+    }
+  ]
+}
