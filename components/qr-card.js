@@ -1,0 +1,7 @@
+'use client';
+import {useRef,useEffect,useState} from 'react';import QRCode from 'qrcode';import {siteUrl} from '../lib/client';
+export default function QrCard({restaurantSlug,menuSlug}){const canvas=useRef(null),[error,setError]=useState('');const base=siteUrl();const link=base?base+'/r/'+encodeURIComponent(restaurantSlug)+'/m/'+encodeURIComponent(menuSlug):'';
+ useEffect(()=>{if(!link||!canvas.current)return;QRCode.toCanvas(canvas.current,link,{width:300,margin:4,errorCorrectionLevel:'M',color:{dark:'#000000',light:'#ffffff'}},err=>{if(err)setError('No se pudo generar el QR.');});},[link]);
+ function download(){if(!canvas.current)return;canvas.current.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='QR-'+restaurantSlug+'-'+menuSlug+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);},'image/png');}
+ if(!link)return <p className="notice">El QR imprimible estará disponible al configurar el dominio HTTPS definitivo de la aplicación. No imprimas un QR de una dirección local.</p>;
+ return <div className="qr-box"><canvas ref={canvas} aria-label={'QR de la carta '+restaurantSlug}/><div><p>Este enlace se conserva cuando cambias precios y productos.</p><p style={{overflowWrap:'anywhere'}}><a href={link} target="_blank" rel="noreferrer">{link}</a></p><button className="button" onClick={download} disabled={!!error}>Descargar QR gratuito</button>{error&&<p role="alert">{error}</p>}</div></div>;}
